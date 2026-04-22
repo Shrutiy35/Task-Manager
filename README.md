@@ -4,7 +4,7 @@
 
 This project is a scalable REST API with Authentication and Role-Based Access Control, along with a basic React frontend to interact with the APIs.
 
----
+
 
 ## 🛠 Tech Stack
 
